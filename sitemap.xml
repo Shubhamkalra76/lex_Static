@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core pages -->
+  <url><loc>https://lexpolaris.in/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lexpolaris.in/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/principal-advocate</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lexpolaris.in/insights</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Service detail pages -->
+  <url><loc>https://lexpolaris.in/expertise/civil-litigation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/criminal-litigation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/commercial-disputes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/real-estate-rera</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/corporate-advisory</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/contract-drafting</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/due-diligence</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/legal-notices-pleadings</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/risk-management-regulatory-support</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/dispute-resolution</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/property-disputes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/startup-legal-advisory</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexpolaris.in/expertise/intellectual-property-rights</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Insight articles -->
+  <url><loc>https://lexpolaris.in/insights/ai-and-indian-law-businesses</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/ai-content-and-ipr-questions</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/real-estate-due-diligence-india</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/rera-complaints-delayed-possession</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/ipr-for-startups</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/contract-risks-tech-ai-agreements</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/reduce-legal-risk-before-scaling</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/property-disputes-gurugram-delhi-ncr</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/collaboration-partnership-agreement</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/legal-documentation-real-estate</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/data-ai-business-liability</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/trademark-copyright-brand-protection</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/due-diligence-mergers-investments</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/commercial-litigation-india-guide</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/contract-drafting-mistakes</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/rera-vs-civil-court</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/startup-legal-compliance-checklist</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/data-privacy-cyber-risk-compliance</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/shareholder-disputes-resolution</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://lexpolaris.in/insights/legal-risk-management-high-growth</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Legal -->
+  <url><loc>https://lexpolaris.in/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://lexpolaris.in/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://lexpolaris.in/disclaimer</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+</urlset>

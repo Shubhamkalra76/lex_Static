@@ -1,0 +1,5 @@
+/api/enquiries /api/enquiries.json 200
+/api/status /api/status.json 200
+/api/auth/me /api/auth-me.json 200
+/api/* /api/empty.json 200
+/* /index.html 200

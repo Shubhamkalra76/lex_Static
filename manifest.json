@@ -1,0 +1,22 @@
+{
+  "short_name": "Lex Polaris",
+  "name": "Lex Polaris, Advocates & Solicitors",
+  "icons": [
+    {
+      "src": "/brand/lex-polaris-icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/lex-polaris-icon.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#121C40",
+  "background_color": "#F7F3EC"
+}
